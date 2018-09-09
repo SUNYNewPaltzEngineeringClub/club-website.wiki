@@ -1,5 +1,5 @@
 ## Workflow for editing website
-*website testing* ▶️ *master* ▶️  *gh-pages*
+**website testing** ▶️ **master** ▶️  **gh-pages**
 
 Branches | Description
 ------------ | -------------
